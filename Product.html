@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Product</title>
+
+ <style>
+    body {
+      text-align: center;
+      padding: 10px;
+    }
+
+    .tooltip {
+      position: relative;
+      display: inline-block;
+      margin: 10px;
+    }
+
+    .tooltip .tooltiptext {
+      visibility: hidden;
+      width: 80px;
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 6px 0;
+      position: absolute;
+      z-index: 1;
+      bottom: 125%;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+      opacity: 1;
+    }
+
+  .nave-button1,
+  .nave-button2,
+  .nave-button3,
+  .nave-button5,
+  .nave-button6,
+  .nave-button {
+     color: #fff;
+    border: 50px;
+    margin: 5px;
+    cursor: pointer;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    font-size: 15px;
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+    border-radius: 50px;
+    }
+
+    .nave-button1:hover,
+    .nave-button2:hover,
+    .nave-button3:hover,
+    .nave-button5:hover,
+    .nave-button6:hover,
+    .nave-button:hover {
+      background-color: #007bff;
+      width: 60px;
+      height: 60px;
+      color: #fff;
+    }
+
+    .badge {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      background-color: red;
+      color: white;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 50%;
+    }
+
+.Home{
+  width: 100%;
+  height: 100%;
+}
+
+.row1 {
+  margin-top: 10px;
+  margin-left: 50px;
+}
+
+.row1:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.column1 {
+  float: left;
+  width: 22%;
+  padding: 0 15px;
+
+}
+
+.card img {
+  width: 86.60%;
+  height: 38vh;
+  object-fit: cover;
+  border-radius: 10px 10px 0px 0px;
+  padding-right: 5px;
+
+}
+
+
+.card1 {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  text-align: center;
+  background-color: #262e35;
+  border-radius: 0px 0px 10px 10px;
+  margin-top: -8px;
+  margin-left: 20px;
+  width: 100%;
+}
+
+.button1{
+  border-radius: 25px;
+  position: relative;
+  background-color:#171717;
+  color:#E6E6E6;
+  text-decoration: none;
+  transition: all 0.5s;
+  cursor: pointer;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  width: 50%;
+  text-align: center;
+  height: 35px;
+  border: transparent;
+  display: inline-block;
+}
+
+.button1 span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button1:hover span {
+  padding-right: 25px;
+}
+
+.button1 span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: -20px;
+  transition: opacity 0.5s;
+}
+
+.button1:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+  </style>
+
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</head>
+<body>
+<p class="Line">
+      4.9% DISCOUNT SHIPPING ON ALL LAGOS ORDERS ABOVE N100,000 (14 ITEMS MAX) |
+      WORLDWIDE SHIPPING AVAILABLE
+    </p>
+
+  <div class="tooltip">
+
+            <a href="Home.html">
+            <p class="nave-button1">
+              <ion-icon name="home-outline" class="Home"></ion-icon>
+              <span class="tooltiptext">Home</span>
+            </p></a>
+            </div>
+
+          <div class="tooltip">
+            <a href="Product.html">
+            <p class="nave-button2">
+              <ion-icon name="bag-handle-outline" class="Home"></ion-icon>
+              <span class="tooltiptext">Product</span>
+            </p></a>
+            </div>
+
+            <div class="tooltip">
+        <p class="nave-button3">
+          <ion-icon name="cart-outline" class="Home"></ion-icon>
+          <span class="badge">2</span>
+          <span class="tooltiptext">Cart</span>
+        </p>
+      </div>
+
+
+        <div class="tooltip">
+        <a href="Sign_in.html">
+        <p class="nave-button6">
+          <ion-icon name="log-out-outline" class="Home"></ion-icon>
+          <span class="tooltiptext">Log Out</span>
+        </p></a>
+      </div>
+
+        <div class="tooltip">
+        <p class="nave-button">
+          <ion-icon name="person-circle-outline" class="Home"></ion-icon>
+          <span class="tooltiptext">Profile</span>
+        </p>
+        </div>
+
+      </div>
+    </div>
+
+
+<br>
+<br><br>
+    <div class="row1">
+      <div class="column1">
+        <div class="card">
+          <a href="view1.html"><img src="Product/20241027_160506.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view2.html" ><img src="Product/20241027_160810.jpg" alt="beddings"></a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view3.html" ><img src="Product/20241219_090746.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view4.html" ><img src="Product/20241222_155321.jpg" alt="beddings"></a>
+
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Baccarat Rouge</p>
+          <a href="view1.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>WILD WOOD</p>
+          <a href="view2.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>31 2005 WHITE GOLD</p>
+          <a href="view3.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>ANGEL’S SHARE</p>
+          <a href="view4.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+    </div>
+    <br><br>
+    <div class="row1">
+      <div class="column1">
+        <div class="card">
+          <a href="view5.html" ><img src="Product/20241222_155331.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view6.html" ><img src="Product/20241222_155414.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view7.html" > <img src="Product/20241223_165657.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view8.html" ><img src="Product/20241227_173510.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>OAREDA</p>
+          <a href="view5.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>J'ADORE</p>
+          <a href="view6.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>JUNGLE NATURAL</p>
+          <a href="view7.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>PORTRAITS</p>
+          <a href="view8.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+    </div>
+
+    <br><br><br>
+    <div class="row1">
+      <div class="column1">
+        <div class="card">
+          <a href="view9.html" > <img src="Product/20241227_174216.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view10.html" > <img src="Product/20241227_174249.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view11.html" >  <img src="Product/20241227_174309.jpg" alt="beddings"></a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view12.html" > <img src="Product/20241227_174332.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Bleu de Chanel </p>
+          <a href="view9.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Fragrance</p>
+          <a href="view10.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Tom Ford</p>
+          <a href="view11.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Acqua Di Giò Absolu</p>
+          <a href="view12.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+    </div>
+
+
+    <br><br><br>
+    <div class="row1">
+      <div class="column1">
+        <div class="card">
+          <a href="view13.html" ><img src="Product/20250119_171759.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view14.html" ><img src="Product/retouch_2025020618463244.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view15.html" ><img src="Product/retouch_2025010322404309.jpg" alt="beddings"></a>
+
+        </div>
+      </div>
+      <div class="column1">
+        <div class="card">
+          <a href="view16.html" ><img src="Product/photo_2025-02-23_23-21-40.jpg" alt="beddings"> </a>
+
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Bleu de Chanel </p>
+          <a href="view13.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Fragrance</p>
+          <a href="view14.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Tom Ford</p>
+          <a href="view15.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+
+      <div class="column1">
+        <div class="card1">
+          <p>Acqua Di Giò Absolu</p>
+          <a href="view16.html" class="button1"><span>View</span></a>
+        </div>
+      </div>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bead</title>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+
+  <style>
+    .tooltip {
+      position: relative;
+    }
+
+    .tooltip .tooltiptext {
+      visibility: hidden;
+      width: 60px;
+      height: 30px;
+      background-color: #555;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 5px 0;
+      position: absolute;
+      z-index: 1;
+      bottom: 125%;
+      right: 0%;
+      margin-left: -40px;
+      opacity: 0;
+      transition: opacity 0.3s;
+      font-size: 15px;
+    }
+
+    .tooltip .tooltiptext::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      margin-left: -5px;
+      border-width: 5px;
+      border-style: solid;
+      border-color: #555 transparent transparent transparent;
+    }
+
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    #regForm {
+      background-color: #ffffff;
+      margin: 100px auto;
+      font-family: Raleway;
+      padding: 40px;
+      width: 70%;
+      min-width: 300px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    input {
+      padding: 10px;
+      width: 100%;
+      font-size: 17px;
+      font-family: Raleway;
+      border: 1px solid #aaaaaa;
+    }
+
+
+    input.invalid {
+      background-color: #ffdddd;
+    }
+
+    .tab {
+      display: none;
+    }
+
+    button {
+      background-color: #04aa6d;
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 17px;
+      font-family: Raleway;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+
+    #prevBtn {
+      background-color: #bbbbbb;
+    }
+
+    .step {
+      height: 15px;
+      width: 15px;
+      margin: 0 2px;
+      background-color: #bbbbbb;
+      border: none;
+      border-radius: 50%;
+      display: inline-block;
+      opacity: 0.5;
+    }
+
+    .step.active {
+      opacity: 1;
+    }
+
+
+    .step.finish {
+      background-color: #04aa6d;
+    }
+
+    .card {
+   background-color: #f0f0f0;
+  border: 1px solid #ccc; }
+
+    </style>
+
+  <body>
+    <p class="Line">
+      4.9% DISCOUNT SHIPPING ON ALL LAGOS ORDERS ABOVE N100,000 (14 ITEMS MAX) |
+      WORLDWIDE SHIPPING AVAILABLE
+    </p>
+    <div class="container">
+      <div class="sidebar">
+        <div class="top">
+          <div class="header">
+            <ion-icon name="stats-chart-sharp" class="chart" ></ion-icon>
+          <p class="pick">Top pick</p>
+        </div>
+
+          <div class="image-container">
+            <img src="Images/20241227_174424.jpg" alt="beads" class="bead">
+            <ion-icon name="camera-sharp" class="ico"></ion-icon>
+          </div>
+
+            <div class="image-container">
+               <img src="Images/20250112_164317.jpg" alt="beads" class="beads">
+               <ion-icon name="camera-sharp" class="ico0"></ion-icon>
+               </div>
+              </div>
+        <br />git
+        <div class="order">
+          <p class="Last">Last Order</p>
+          <div class="Prof">
+            <img src="Images/Screenshot_30-9-2024_15334_www.pinterest.com.jpeg" alt="Profile" class="profi" />
+            <div class="order-text">
+              <div class="Commment">
+              <p class="Commment"> <b>James Brown</b></p>
+              <p class="Commmment">Nice Products</p>
+            </div>
+              <ion-icon name="ellipsis-vertical-sharp" class="ellop"></ion-icon>
+            </div>
+
+          </div>
+
+          <div class="Prof">
+            <img src="Images/20241027_160334.jpg" alt="Profile" class="profi" />
+            <div class="order-text">
+              <div>
+              <p class="Commment"><b>Will Jack</b></p>
+              <p class="Commmment">I like this.</p>
+            </div>
+              <ion-icon name="ellipsis-vertical-sharp" class="ellop"></ion-icon>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-content">
+        <div class="grid-container">
+          <div class="large">
+            <div class="sr">
+              <div class="sc">
+             <div class="search-bar">
+            <img src="Images/20241027_160810.jpg" alt="Profile" class="sear">
+             <input class="search-ba" type="text" placeholder="Search...">
+      </div></div></div>
+      <!-- <div class="small">Explore Category</div> -->
+       <div class="mid">
+       <div class="medium">
+        <img src="Images/20241027_160413.jpg" alt="" class="imgee">
+       </div>
+      </div>
+    </div>
+    </div>
+      </div>
+      <div class="navigation">
+
+        <a href="Home.html">
+          <p class="nav-button1">
+            <img src="Images/Screenshot_30-9-2024_115335_www.pinterest.com.jpeg" alt="logo" class="logo250">
+          </p></a>
+
+
+          <div class="tooltip">
+
+            <a href="Home.html">
+            <p class="nav-button1">
+              <ion-icon name="home-outline"></ion-icon>
+              <span class="tooltiptext">Home</span>
+            </p></a>
+            </div>
+
+          <div class="tooltip">
+            <a href="Product.html">
+            <p class="nav-button2">
+              <ion-icon name="bag-handle-outline"></ion-icon>
+              <span class="tooltiptext">Product</span>
+            </p></a>
+            </div>
+
+            <div class="tooltip">
+        <p class="nav-button3">
+          <ion-icon name="cart-outline"></ion-icon>
+          <span class="badge">2</span>
+          <span class="tooltiptext">Cart</span>
+        </p>
+      </div>
+
+        <div class="tooltip">
+        <p class="nav-button5">
+          <ion-icon name="heart-outline"></ion-icon>
+          <span class="tooltiptext">Likes</span>
+        </p>
+      </div>
+
+        <br /><br /><br /><br /><br /><br>
+        <br />
+
+        <div class="tooltip">
+        <a href="Sign_in.html">
+        <p class="nav-button6">
+          <ion-icon name="log-out-outline"></ion-icon>
+          <span class="tooltiptext">Log Out</span>
+        </p></a>
+      </div>
+
+        <div class="tooltip">
+        <p class="nav-button">
+          <ion-icon name="person-circle-outline"></ion-icon>
+          <span class="tooltiptext">Profile</span>
+        </p>
+        </div>
+
+      </div>
+    </div>
+    <br /> <br><br><br>
+
+
+    <!-- Picture motion -->
+
+
+        <div class="box">
+            <div class="slider">
+                <div class="slide">
+                    <img src="Images/20241027_160334.jpg" alt="Beads">
+                    <img src="Images/20241027_160803.jpg" alt="Beads">
+                    <img src="Images/20241027_160810.jpg" alt="Beads">
+                    <img src="Images/20241027_160413.jpg" alt="Beads">
+                    <img src="Images/20241027_160429.jpg" alt="Beads">
+                    <img src="Images/20241027_160506.jpg" alt="Beads">
+                    <img src="Images/20241027_163919.jpg" alt="Beads">
+                </div>
+                <div class="slide">
+                    <img src="Images/20241027_160334.jpg" alt="Beads">
+                    <img src="Images/20241027_160803.jpg" alt="Beads">
+                    <img src="Images/20241027_160810.jpg" alt="Beads">
+                    <img src="Images/20241027_160413.jpg" alt="Beads">
+                    <img src="Images/20241027_160429.jpg" alt="Beads">
+                    <img src="Images/20241027_160506.jpg" alt="Beads">
+                    <img src="Images/20241027_163919.jpg" alt="Beads">
+                </div>
+            </div>
+        </div>
+
+
+    <div class="snow">
+      <p class="Now"><b>Shop Now</b></p>
+    </div>
+
+    <div class="ro">
+      <div class="col">
+        <p class="emo">
+          <ion-icon name="time-sharp"></ion-icon>
+        </p>
+        <p class="textt">Shipping by the ending of each month</p>
+      </div>
+      <div class="col">
+        <p class="emo1">
+          <ion-icon name="car-sharp"></ion-icon>
+        </p>
+        <p class="textt1">Free shipping from 30,000 excl. VAT*</p>
+      </div>
+    </div> <br><br>
+
+    <div class="ro1">
+      <div class="col1">
+        <p class="emo2">
+          <ion-icon name="heart-sharp"></ion-icon>
+           </p>
+        <p class="textt2">Items of different choices</p>
+      </div>
+
+      <div class="col1">
+        <p class="emo3">
+          <ion-icon name="pricetags-outline"></ion-icon>
+        </p>
+        <p class="textt3">Items of different choices</p>
+      </div>
+    </div>
+
+<!-- Flip section -->
+
+ <div class="contain">
+<img src="Images/20241027_160413.jpg" alt="bead">
+<img src="Images/20241027_160334.jpg" alt="bead">
+<img src="Images/20241027_160413.jpg" alt="bead">
+<img src="Images/20241027_162606.jpg" alt="bead">
+<img src="Images/20241027_160506.jpg" alt="bead">
+<img src="Images/20241027_160810.jpg" alt="bead">
+ </div>
+
+
+ <div class="Prodctss">
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-background"> class</div>
+      <div class="card-category">
+        <img src="Images/20241027_160334.jpg" alt="" class="blur" />
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-background"></div>
+      <div class="card-category">
+        <img src="Images/20241027_160413.jpg" alt="" class="blur" />
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-background"></div>
+      <div class="card-category">
+        <img src="Images/20241027_160429.jpg" alt="" class="blur" />
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-background"></div>
+      <div class="card-category">
+        <img src="Images/20241027_160506.jpg" alt="" class="blur" />
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-background"></div>
+      <div class="card-category">
+        <img src="Images/20241027_160810.jpg" alt="" class="blur" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- customer service -->
+ <h2 class="cs">Customers Service</h2>
+
+ <div class="containe">
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="help-circle-sharp"></ion-icon>
+  </p>
+  FAQ
+</button>
+
+
+ <div class="content">
+
+   <p>
+    <span class="custumer_pick">FAQ at Beads Wholesale Online</span>
+    <br>
+
+    <span class="custumer_small">Frequently asked questions at Beads Wholesale Online</span>
+    <br><br>
+
+    <span class="custumer_small">What is the delivery time of my order?</span>
+    <br>
+
+    We will do our best to ship your order as soon as possible,
+    Currently we ship your order within 1-2 working days. If you haven't
+    received your order within 5 working days than please send an e-
+    mail to our customer service.
+    <br>
+
+    <span>How can I return items?</span>
+    <br>
+    We have a no hassle returns policy because we know how
+    important it is to you to ensure you get the right beads for your
+    design. So if the beads you've bought aren't to your liking for any
+    reason, we'll refund them for you without a fuss. Simply ensure
+    they're unused and in original packaging. For the complete return
+    policy please click here
+    <br><br>
+
+    <span>Can I make an order as a private customer?</span>
+
+
+    We are a wholesaler and deliver only to companies with a VAT
+    number. As a private customer it is unfortunately not possible to
+    order on our website
+    My order is not complete delivered, what to do?
+    We are sorry to hear that you miss an item or items. What you
+    could do is send an e-mail to our customer service. Mention you
+    order number clearly in your e-mail, as well as the article numbers
+    of the articles concerned
+    I'm not satisfied with the delivered articles, what to do?
+    We are sorry to hear that you are not completely satisfied with
+    your delivered articles. What you could do is send an e-mail to our
+    customer service. Mention your order number clearly in your e-
+    mail, as well as the article numbers of the articles concerned. If
+    you have a comment or question about the quality or colour of
+    your article, please attach a detailed picture on a white
+    background.
+  </p>
+ </div>
+
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="bag-check-sharp"></ion-icon>
+  </p>
+Shipping
+</button>
+ <div class="content">
+   <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="card-sharp"></ion-icon>
+  </p>
+  Payment Method
+  </button>
+ <div class="content">
+   <p>During the ordering process you can choose the following
+    payment methods:
+    1. PayPal
+    Through the secured payment environment of Adyen you can
+    easily pay your order with PayPal
+    2. Visa Credit card
+    Through the secured payment environment of Adyen you car
+    easily pay your order with your Visa Card
+    3. MasterCard Credit card
+    Through the secured payment environment of Adyen you can
+    easily pay your order with your MasterCard
+    4. Maestro
+    Through the secured payment environment of Adyen you car
+    easily pay your order with Maestro from Mastercard
+    5. American Express
+    Through the secured payment environment of Adyen you can
+    easily pay your order with vour American Express card</p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="repeat-sharp"></ion-icon>
+  </p>
+  Return</button>
+ <div class="content">
+   <p>
+    How to return something from
+    Beads Wholesale Online?
+    Returns at Beads Wholesale Online
+    We always aim for complete customer satisfaction. Through our
+    fair price - service - quality ratio we rarely have returns
+    How do I return an item?
+    If you wish to return an item, you can register the return via the link
+    below:
+    https://www.returnform.com/beads-wholesale-online
+    From March 1, 2024, an attached form will be required to process
+    returns. This form is necessary for returns to be processed
+    (available through the link)
+    Below you can find our return conditions:
+    1. Returns are only possible within 14 days after receipt of the
+    order.
+    2. The cost and risk of the return are for the buyer; damage or loss
+    in transport is not the company's responsibility
+    3. Returned items must be returned in good condition and their
+    original, unopened packaging. We do not accept opened
+    packages, and these will not be refunded.
+    4. If you were entitled to a volume discount due to the purchase
+    amount, it is possible that the purchase amount falls below a
+    certain discount scale due to the return shipment. As a result, the
+    discount may be partially or even completely cancelled. This is
+    settled with the credit.
+    5. In case of return, you will receive a credit in your shopping cart
+    which can be used for a next order.
+    Is the item defective or damaged? Please contact our customer
+    service first: info@beads-wholesale-online.com
+    Parcel refused?
+    Please note that you if you refuse the parcel upon delivery or if you
+    fail to collect your parcel from the access point within the
+    appointed time, both the shipping and return costs will be at your
+    own expense. These costs will be deducted from the amount that
+    is to be settled
+   </p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="pricetags-sharp"></ion-icon>
+  </p>
+  Quantity discount</button>
+ <div class="content">
+   <p>Quantity discount at Beads Wholesale
+    Online
+    At Beads Wholesale Online we cherish our customers. That's why
+    we offer an appealing discount schedule with discounts up tc
+    20%! We calculate these discounts from the complete price
+    exclusive VAT. Which means you also get discount over products
+    with an special price offer.
+    Stacking Discount Schedule of Beads Wholesale Online
+    Total amount
+    € 200,00
+    €300,00
+    400,00
+    € 500,00
+    د 600,00
+    Discount
+    89%
+    11%
+    14%
+    18%
+    20%</p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="information-circle-sharp"></ion-icon>
+  </p>
+  About{Comany name}</button>
+ <div class="content">
+   <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="location-sharp"></ion-icon>
+  </p>
+  UPS Access Point</button>
+ <div class="content">
+   <p>UPS Access Point
+    Pick up your delivery when it suits you!
+    You don't have to stay at home anymore to wait for your package
+    to arrive thanks to our new shipping method. Ilt is available for the
+    same keen tariffs. You can now pick up your delivery at a near UPS
+    Access Point,
+    In our checkout process you can choose for 'Pick up at a UPS
+    Access Point'. We show you the ten nearest pick up locations
+    according to your given address. Do you prefer a different
+    address? You can easily change the zipcode by entering a
+    different one in the bar above the results. Click the search button
+    and the new locations will be shown
+    Also for this shipping method applies the delivery is free from
+    £100/€100 excl. VAT within the UK. Other countries also get free
+    delivery from a certain order amount. Please check our shipping
+    costs page for more information</p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="people-circle-sharp"></ion-icon>
+  </p>
+  Vacancies</button>
+ <div class="content">
+   <p>Bead Makers Neede</p>
+ </div>
+
+ <button type="button" class="collapsible">
+  <p class="u1" >
+    <ion-icon name="rocket-sharp"></ion-icon>
+  </p>
+  UPS Express Saver</button>
+ <div class="content">
+   <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+ </div>
+ <div class="vid">
+        <video src="Images/VID-20250121-WA0024.mp4" controls></video>
+      </div>
+ </div>
+<br>
+
+    <script>
+      var coll = document.getElementsByClassName("collapsible");
+      var i;
+
+      for (i = 0; i < coll.length; i++) {
+        coll[i].addEventListener("click", function() {
+          this.classList.toggle("active");
+          var content = this.nextElementSibling;
+          if (content.style.display === "block") {
+            content.style.display = "none";
+          } else {
+            content.style.display = "block";
+          }
+        });
+      }
+      </script>
+
+
+</div>
+
+
+<!-- contact -->
+<div class="contact_section">
+<h2 class="contacts">Contact</h2>
+<div class="shift">
+<p>Contact {Company name} wholesale online</p>
+<p>Contact detail Nigeria number on beads wholesaler</p>
+<p>If you have any questions related to your visit on our website,
+  you can contact us with the contact details below. Email will be
+  responded quickly.If you have a question about your order,please
+  mention your order number so we can help you more efficiently.</p>
+</div>
+</div>
+<br><br>
+
+<h2 class="touch">GET IN TOUCH</h2>
+
+<div class="flip">
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <p class="front">
+          <ion-icon name="call-sharp"></ion-icon>
+        </p>
+      </div>
+      <div class="flip-card-back">
+        <p class="back">
+          <ion-icon name="call-sharp"></ion-icon>
+        </p>
+        <p class="textt">(+234) 704 242 1159
+          Monday to Friday 9:00 to 13:00
+           CET</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+       <p class="front1">
+        <ion-icon name="phone-portrait-sharp"></ion-icon>
+       </p>
+      </div>
+
+      <div class="flip-card-back">
+        <p class="back1">
+          <ion-icon name="phone-portrait-sharp"></ion-icon>
+        </p>
+        <p class="textt">(+234) 704 242 1159
+          Monday to Friday 9:00 to 15:00
+           CET</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="flip1">
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <p class="front2">
+          <ion-icon name="mail-sharp"></ion-icon>
+        </p>
+      </div>
+      <div class="flip-card-back">
+        <p class="back2">
+          <ion-icon name="mail-sharp"></ion-icon>
+        </p>
+      <p class="textt2">Mail to
+        {company name}.gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+       <p class="front3">
+        <ion-icon name="location-sharp"></ion-icon>
+       </p>
+      </div>
+      <div class="flip-card-back">
+        <p class="back3">
+          <ion-icon name="location-sharp"></ion-icon>
+        </p>
+        <p class="textt3">Mail to
+          {company name}.gmail.com</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="column">
+      <label class="label" for="name"><p class="yxt">Your Name*</p>
+
+      <input class="name" name="name" />
+
+      <label  class="label" for="email" class="">
+        <p class="yxt">Your email address*</p>
+      </label>
+
+      <input type="email" class="email" name="email" />
+
+      <label   class="label" for="message">
+      <p class="yxt">Your message*</p>
+
+      </label>
+      <textarea class="textarea" name="message"></textarea>
+      <br /><br />
+      <button class="send">Send</button>
+    </div>
+  </div>
+
+  <div class="I" >
+    <div class="icon-container">
+        <div class="icon">
+
+      <p >
+      <ion-icon name="logo-whatsapp"></ion-icon>
+      </p>
+    </div>
+
+        <div class="icon">
+            <p class="inst">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </p>
+        </div>
+
+        <div class="icon">
+            <p class="face">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </p>
+        </div>
+
+        <div class="icon">
+          <p class="link">
+            <ion-icon name="logo-linkedin"></ion-icon>
+          </p>
+      </div>
+
+      <div class="icon">
+        <p class="tic">
+        <ion-icon name="logo-tiktok"></ion-icon>
+        </p>
+    </div>
+
+
+        <div class="icon">
+          <p class="snap">
+            <ion-icon name="logo-snapchat"></ion-icon>
+          </p>
+        </div> 
+    </div>
+  </div>
+
+<br><br><br>
+
+      <div class="cont">
+          <div class="button"></div>
+          <div class="button"></div>
+          <div class="button"></div>
+          <div class="button"></div>
+          <div class="button"></div>
+      </div>
+
+
+      <div class="cont">
+      <div class="button apple-pay">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Logo">
+        <p class="pay">pay</p>
+    </div>
+    <div class="button"></div>
+    <div class="button"></div>
+    <div class="button"></div>
+  </div>
+  </body>
+</html>
